@@ -1,0 +1,80 @@
+{
+  "chain": [
+    {
+      "index": 0,
+      "timestamp": "2026-04-24T03:42:27.144149+00:00",
+      "transactions": [],
+      "previous_hash": "0",
+      "nonce": 0,
+      "hash": "3a3567bdfe101be480e20939eadf8d817b8a42ef53114eb9bc62e16a98860d66"
+    },
+    {
+      "index": 1,
+      "timestamp": "2026-04-24T03:42:27.384299+00:00",
+      "transactions": [
+        {
+          "transaction_id": "09cc3ccf94b9486b93c212dd73d4b42e",
+          "sender": "wallet_0101",
+          "receiver": "wallet_0124",
+          "amount": 220.75,
+          "timestamp": "2026-04-24T03:42:27.144149+00:00",
+          "tx_count_sender": 9,
+          "tx_count_receiver": 12,
+          "fraud_probability": 0.043,
+          "risk": "LOW",
+          "status": "APPROVED"
+        },
+        {
+          "transaction_id": "75fbf5d221844b8780bf4916bcd45563",
+          "sender": "wallet_0017",
+          "receiver": "wallet_0333",
+          "amount": 18250.0,
+          "timestamp": "2026-04-24T03:42:27.278029+00:00",
+          "tx_count_sender": 15,
+          "tx_count_receiver": 14,
+          "fraud_probability": 0.9708,
+          "risk": "HIGH",
+          "status": "FLAGGED"
+        },
+        {
+          "transaction_id": "06471798acec44d89609cbfaa7e9a8dc",
+          "sender": "wallet_0200",
+          "receiver": "wallet_new_9001",
+          "amount": 9100.0,
+          "timestamp": "2026-04-24T03:42:27.335972+00:00",
+          "tx_count_sender": 54,
+          "tx_count_receiver": 0,
+          "fraud_probability": 0.9744,
+          "risk": "HIGH",
+          "status": "FLAGGED"
+        }
+      ],
+      "previous_hash": "3a3567bdfe101be480e20939eadf8d817b8a42ef53114eb9bc62e16a98860d66",
+      "nonce": 0,
+      "hash": "45f2d7a69a6c18fc7e6a4dcd596548b515fe1effb352ba77fc76867d95c1ead7"
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-04-24T03:42:27.433104+00:00",
+      "transactions": [
+        {
+          "transaction_id": "afda7a5a42564495b53f8f2cee9bf65c",
+          "sender": "wallet_0088",
+          "receiver": "wallet_0199",
+          "amount": 760.0,
+          "timestamp": "2026-04-24T03:42:27.384299+00:00",
+          "tx_count_sender": 13,
+          "tx_count_receiver": 19,
+          "fraud_probability": 0.0726,
+          "risk": "LOW",
+          "status": "APPROVED"
+        }
+      ],
+      "previous_hash": "45f2d7a69a6c18fc7e6a4dcd596548b515fe1effb352ba77fc76867d95c1ead7",
+      "nonce": 0,
+      "hash": "7408fc7048a8fef7ac3f38fdbb57618bdff88afa739e4c92a2db035e25ac0dd4"
+    }
+  ],
+  "pending_transactions": [],
+  "is_valid": true
+}
